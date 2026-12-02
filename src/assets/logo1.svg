@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 222 48" role="img" aria-label="Arbivana">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF5A4E"/>
+      <stop offset="1" stop-color="#FFB547"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="14" fill="#FFFFFF" stroke="url(#g)" stroke-width="1.5"/>
+  <path d="M14 35 L21.5 14" stroke="#FF5A4E" stroke-width="4.6" stroke-linecap="round" fill="none"/>
+  <path d="M34 35 L26.5 14" stroke="#FFB547" stroke-width="4.6" stroke-linecap="round" fill="none"/>
+  <path d="M18.4 29 H29.6" stroke="#FF8F7A" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+  <circle cx="24" cy="11" r="2.5" fill="#FF8F7A"/>
+  <g fill="none" stroke="#14110F" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(62 0)"><path d="M1.8 34.2 L11 11.8 L20.2 34.2 M5.2 27 H16.8"/></g>
+    <g transform="translate(88 0)"><path d="M1.8 20.8 V34.2 M1.8 26.5 C1.8 22 4.5 20.8 9.5 20.8"/></g>
+    <g transform="translate(103 0)"><path d="M1.8 11.8 V34.2"/><circle cx="9.6" cy="27.5" r="7"/></g>
+    <g transform="translate(126 0)"><path d="M1.8 20.8 V34.2"/></g>
+    <g transform="translate(134 0)"><path d="M1.8 20.8 L8.4 34.2 L15 20.8"/></g>
+    <g transform="translate(155 0)"><circle cx="8.6" cy="27.5" r="7"/><path d="M15.6 20.8 V34.2"/></g>
+    <g transform="translate(177 0)"><path d="M1.8 20.8 V34.2 M1.8 27 C1.8 22 4.6 20.8 8.8 20.8 C13.2 20.8 15.6 23 15.6 27.5 V34.2"/></g>
+    <g transform="translate(198 0)"><circle cx="8.6" cy="27.5" r="7"/><path d="M15.6 20.8 V34.2"/></g>
+  </g>
+  <circle cx="127.8" cy="12.4" r="2.3" fill="#FF5A4E"/>
+</svg>
