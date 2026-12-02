@@ -1,4 +1,4 @@
-import { Clock, Mail, MapPin } from 'lucide-react'
+import { Clock, Mail } from 'lucide-react'
 import AnimatedSection from '../components/AnimatedSection'
 import FAQ from '../components/FAQ'
 import PageHero from '../components/PageHero'
@@ -91,24 +91,6 @@ const Contact = () => (
             </GlowCard>
           </AnimatedSection>
 
-          <AnimatedSection delay={0.16}>
-            <GlowCard accent="amber" className="flex items-start gap-4 p-6">
-              <IconBadge icon={MapPin} accent="amber" />
-              <div>
-                <h3 className="font-display text-base font-bold text-strong">Address</h3>
-                <p className="mt-1 text-body">
-                  {SITE.addressLines.map((l) => (
-                    <span key={l} className="block">
-                      {l}
-                    </span>
-                  ))}
-                </p>
-                <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer" className="mt-1 inline-block text-sm text-muted hover:text-amber-deep hover:underline">
-                  Visit our office
-                </a>
-              </div>
-            </GlowCard>
-          </AnimatedSection>
 
           <AnimatedSection delay={0.2}>
             <GlowCard accent="coral" className="flex items-start gap-4 p-6">

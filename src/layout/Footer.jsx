@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, ArrowUp, Check, Clock, Heart, Mail, MapPin } from 'lucide-react'
+import { ArrowRight, ArrowUp, Check, Clock, Heart, Mail } from 'lucide-react'
 import Logo from '../components/Logo'
 import { FOOTER_SERVICES, QUICK_LINKS, SITE } from '../data/site'
 import { Container } from '../components/ui'
@@ -111,16 +111,6 @@ const Footer = () => {
                 <Mail className="mt-0.5 h-4 w-4 flex-none text-coral-deep" aria-hidden="true" />
                 <a href={`mailto:${SITE.email}`} className="transition hover:text-coral-deep">
                   {SITE.email}
-                </a>
-              </li>
-              <li className="flex gap-3">
-                <MapPin className="mt-0.5 h-4 w-4 flex-none text-amber-deep" aria-hidden="true" />
-                <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer" className="transition hover:text-coral-deep">
-                  {SITE.addressLines.map((l) => (
-                    <span key={l} className="block">
-                      {l}
-                    </span>
-                  ))}
                 </a>
               </li>
               <li className="flex gap-3">
