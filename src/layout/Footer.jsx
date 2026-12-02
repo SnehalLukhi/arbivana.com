@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, ArrowUp, Check, Clock, Heart, Mail, MapPin } from 'lucide-react'
-import logo from '../assets/logo.svg'
+import Logo from '../components/Logo'
 import { FOOTER_SERVICES, QUICK_LINKS, SITE } from '../data/site'
 import { Container } from '../components/ui'
 import { EMAIL_RE } from '../components/FormFields'
@@ -71,7 +71,7 @@ const Footer = () => {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           <div>
             <Link to="/" aria-label="Arbivana home" className="inline-block">
-              <img src={logo} alt="Arbivana" className="h-10 w-auto" width="185" height="40" />
+              <Logo className="h-9 sm:h-10" />
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-body">
               Digital marketing and monetisation studio helping brands acquire customers, increase conversions, and grow revenue with data-driven campaigns.

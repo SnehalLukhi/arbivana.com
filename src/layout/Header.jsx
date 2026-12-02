@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { ArrowRight, ChevronDown, Mail, Menu, X } from 'lucide-react'
-import logo from '../assets/logo.svg'
+import Logo from '../components/Logo'
 import { NAV, NAV_SERVICES, SITE } from '../data/site'
 
 const isActive = (item, pathname) => (item.match ? pathname.startsWith(item.match) : pathname === item.href)
@@ -80,7 +80,7 @@ const Header = () => {
         }`}
       >
         <Link to="/" className="flex-none" aria-label="Arbivana home">
-          <img src={logo} alt="Arbivana" className="h-8 w-auto sm:h-9" width="166" height="36" />
+          <Logo className="h-8 sm:h-9" />
         </Link>
 
         {/* Desktop links */}
