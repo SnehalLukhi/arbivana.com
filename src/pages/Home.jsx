@@ -169,7 +169,7 @@ const Home = () => (
         <AnimatedSection delay={0.1} className="mt-12">
           <AdBanner
             title="Sponsored"
-            image="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&h=300&fit=crop"
+            image="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=1200&h=300&fit=crop"
             href="/offer"
             onClick={() => track('ad_click', { location: 'home_top_ad' })}
           />

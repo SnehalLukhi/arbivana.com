@@ -1,4 +1,4 @@
-import { Clock, Mail } from 'lucide-react'
+import { Clock, ExternalLink, Mail } from 'lucide-react'
 import AnimatedSection from '../components/AnimatedSection'
 import FAQ from '../components/FAQ'
 import PageHero from '../components/PageHero'
@@ -30,6 +30,9 @@ const fields = [
   },
   { name: 'message', label: 'Message', as: 'textarea', required: true, full: true, placeholder: 'Tell us about your project...' },
 ]
+
+// General map view only - deliberately not centered on (or marking) our business address.
+const MAP_SRC = 'https://www.google.com/maps?ll=51.5074,-0.1278&z=15&output=embed'
 
 const FAQS = [
   {
@@ -67,13 +70,22 @@ const Contact = () => (
             <div className="overflow-hidden rounded-3xl border border-line">
               <div className="relative h-0 pb-[56.25%]">
                 <iframe
-                  title="Arbivana Location"
-                  src={SITE.mapsEmbed}
+                  title="Map"
+                  src={MAP_SRC}
                   className="absolute left-0 top-0 h-full w-full border-0"
-                  allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                 />
+                {/* General map view - no business address or marker shown. Opens Google Maps with no predefined location. */}
+                <a
+                  href="https://www.google.com/maps"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-surface px-3 py-1.5 text-[13px] font-semibold text-coral-deep shadow-card transition-colors hover:bg-surface-alt"
+                >
+                  Open in Maps
+                  <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
               </div>
             </div>
           </AnimatedSection>
